@@ -1,0 +1,371 @@
+ /* img {
+		display:block;
+        max-width:100%;
+		height:auto;
+    }
+	*/
+
+	div#peGallery img {
+		max-width:100%;
+		height:auto;
+	}
+
+	.peSlider img {
+	width: auto!important;
+	}
+
+	.animated {
+	visibility: visible!important;
+	}
+
+	  /* WordPress Logined  */
+	.logged-in .peFlareLightbox .peFlareLightboxControls {
+		top: 35px;
+	}
+
+	.peFlareLightbox.desktop .peFlareLightboxContent .peFlareLightboxRenderImage img.fit {
+		width: auto!important;
+	}
+
+	/* Center thumbnails */
+    #peGallery .pe-gallery-images {
+    text-align: center;
+}
+
+#peGallery .pe-gallery-images img {
+    display: inline-block;
+}
+	
+	.pe-gallery-images{
+		margin-bottom:60px;
+	}
+
+	.post-image .pe-gallery-images{
+		margin-bottom:20px;
+	}
+
+	.pe-gallery-images:last-child{
+		margin-bottom:0;
+	}
+	
+	.pe-gallery-carousel {
+		margin-bottom: 20px;
+	}
+
+	.pe-gallery-carousel .videoWrapper {
+		margin-bottom: 0px;
+	}
+
+	.pe-gallery-carousel h6 {
+		margin-top: 10px;
+	}
+	.peFlareLightbox .peFlareLightboxCaptions>div>div>h3 a{
+	color:#b8a279;
+
+}
+
+ /* ----------------------------------------------------------------
+	 Image Thumbnail Size all divice
+-----------------------------------------------------------------*/
+.singleImage {
+	width: auto!important;
+	height: auto!important;
+}
+
+.desktop .peFlareLightbox .peFlareLightboxCaptions>div>div>h3 a:hover{
+	color:#fff;
+}
+
+/*portfolio full width*/
+	
+	.fullscreen{
+		background-color:#fff;
+		padding-bottom:0;
+	}
+	
+	.fullscreen .peIsotopeContainer{
+		border-top:2px solid #fff;
+		background-color:#fff;
+	}
+	
+	.peIsotopeGrid .peIsotopeItem {
+		overflow: hidden; 
+	}
+
+	.peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title{
+		padding:12px 20px;
+		color:#ccc;
+		font-size:12px;
+		font-weight:400;
+		line-height:16px;
+		opacity:0;
+		text-transform:none;
+	}
+
+	.pe-style-dark .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title{
+		color:#ddd;
+	}
+	
+	.peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title a{
+		color:#444;
+		font-size:14px;
+		font-weight:600;
+		display:block;
+		margin-bottom:5px;
+	}
+
+	.pe-style-dark .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title a{
+		color:#fff;
+	}
+	
+	.desktop .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem .cell-title a:hover{
+		color:#ccc;
+	}
+
+	.desktop .pe-style-dark .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem .cell-title a:hover{
+		color:#eee;
+	}
+
+	.desktop .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem:hover div.scalable {
+		opacity: 1;
+	}
+
+	.desktop .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem:hover span.cell-title {
+		opacity: 1;
+	}
+
+	.desktop .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem:hover span.cell-title {
+		color:#444;
+		background-color:transparent;
+	}
+
+	.peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title .description{
+		color:#999;
+		font-size:12px;
+	}
+
+	/*mobile*/
+
+	.mobile .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title {
+		opacity: 1 !important;
+		z-index:10;
+	}
+
+	.mobile .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title{
+		background-color:rgba(255,255,255,0.5);
+		color:#444;
+		padding:8px 10px;
+	}
+
+	.mobile .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title a{
+		font-size:11px;
+		margin-bottom:0;
+	}
+
+	.mobile .peIsotope.portfolio .peIsotopeGrid .peIsotopeItem span.cell-title .description{
+		display:none;
+	}
+
+	
+	/*portfolio single column*/
+	.project-single-col{
+		margin-bottom:60px;
+	}
+	
+
+	/*masonry grid*/
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed{
+		background-color:#fafafa;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed > .videoWrapper{
+		margin-bottom:0;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed > .pe-container{
+		margin-bottom:0;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed .pe-item-text{
+		padding:0 25px;
+		border:1px solid #f7f7f7;
+		border-top:none;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed .pe-item-text .post-title{
+		margin-top:25px;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed .pe-item-text .post-title h2{
+		font-size:16px;
+		font-weight:600;
+		line-height:24px;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed .pe-item-text .pe-item-text-content{
+		clear:both;
+
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed .pe-item-text .pe-item-text-content p{
+		font-size:13px;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed .pe-item-text .pe-item-text-content p{
+		margin-bottom:20px;
+	}
+
+	.peIsotopeGrid .peIsotopeItem .pe-item-mixed .pe-item-text .pe-item-text-content .read-more{
+		width:100%;
+		padding-top:12px;
+		border-top:1px solid #f1f1f1;
+		margin-top:25px;
+	}
+
+	.pe-item-mixed .pe-item-text .comments{
+		float:left;
+		width:40px;
+		margin-right:15px;
+		border-right:1px solid #f1f1f1;
+		height:30px;
+		line-height:30px;
+		padding-right:3px;
+	}
+
+	.pe-item-mixed .pe-item-text .comments > a{
+		color:#666;
+	}
+
+	.pe-item-mixed .pe-item-text .comments i{
+		opacity:0.1;
+	}
+
+	.pe-item-mixed .pe-item-text .entry-meta{
+		float:left;
+		margin-bottom:15px;
+	}
+
+	.pe-item-mixed .pe-item-text .entry-meta span,
+	.pe-item-mixed .pe-item-text .entry-meta span > a{
+		color:#777;
+		font-size:11px;
+	}
+
+	.pe-item-mixed .pe-item-text .entry-meta span > a:hover{
+		color:#b8a279;
+
+	}
+
+	
+	/* bigwig */
+
+.peIsotopeGrid .peIsotopeItem .cell-title.has-icons {
+	font-size: 18px;
+	font-weight:600;
+	top: 0;
+	text-align: center;
+}
+
+.peIsotopeGrid .peIsotopeItem .cell-title.has-icons > span {
+	position: absolute;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    height: 75px;
+    line-height:25px;
+    margin: auto;
+}
+
+.peIsotopeGrid .peIsotopeItem .cell-title.has-icons > span > span{
+	display:block;
+}
+
+@-webkit-keyframes cellZoomOut {
+    0% {
+        -webkit-transform: scale(1,1) translate3d(0px,0px,0px);
+    }
+    
+    100% {
+        -webkit-transform: scale(1.25,1.25) translate3d(0px,20px,0px);
+    }
+}
+
+@keyframes cellZoomOut {
+	0% {
+        transform: scale(1,1);
+    }
+    
+    100% {
+        transform: scale(1.25,1.25);
+    }
+}
+
+/*.desktop .portfolio .peIsotopeGrid .peIsotopeItem.pe-grid-img div.scalable img.animated {
+}*/
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem.pe-grid-img:hover div.scalable img.animated {
+    -webkit-animation-name: cellZoomOut;
+	animation-name: cellZoomOut;
+	-webkit-animation-duration: 10s;
+	animation-duration: 10s;
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem.pe-grid-img div.scalable {
+	-webkit-transition: -webkit-transform 0.4s;
+	-moz-transition: -webkit-transform 0.4s;
+	-ms-transition: transform 0.4s;
+	transition: transform 0.4s;
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem:hover.pe-grid-img div.scalable {
+	-webkit-transform: translate3d(0px,-62px,0px);
+	-moz-transform: translate3d(0px,-62px,0px);
+	transform: translate3d(0px,-62px,0px);
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem a.pe-over-icon {
+	margin-top: 15px;
+	padding: 8px 10px;
+	text-align: center;
+	display: inline-block;
+	color:#fff;
+	border:1px solid #fff;
+	border-color:rgba(255,255,255,0.5);
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem a.pe-over-icon-link{
+	margin-right:25px;
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem a.pe-over-icon-link i{
+	font-size:16px;
+	line-height:24px;
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem a.pe-over-icon-lb i{
+	font-size:20px;
+	line-height:24px;
+	margin-left:2px;
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem a.pe-over-icon i{
+	width:24px;
+	height: 24px;
+	display:block;
+}
+
+.desktop .portfolio .peIsotopeGrid .peIsotopeItem a.pe-over-icon:hover {
+	background-color:#444;
+	border-color:#444;
+	color:#fff;
+}
+/*slider styles*/
+	
+	
+
+
+	
+	
+	

@@ -1,0 +1,17 @@
+.form-table th {
+    padding: 20px 10px;
+}
+
+#wpbody-content .metabox-holder {
+    padding-top: 5px;
+}
+
+/* = Input Textarea 
+-------------------------------------------------------------- */
+
+.meta-box-sortables input[type=text]:not(.newtag) {
+     padding: 6px; 
+     border-radius: 0px; 
+     border: 1px solid #e1e1e1; 
+     background-color: #f9f9f9; 
+}
